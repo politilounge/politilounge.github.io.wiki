@@ -21,4 +21,5 @@
 - Web frontend for querying data from the [Google Civic Information API](https://developers.google.com/civic-information/).
 
 # Collaboration
+Please, come hack with us! This is our first Elixir project and first time trying out this open source learning project thing, so there's bound to be some mistakes. Learners and mentors should join the slack team below...
 - Slack: [Elixir Slack Team](https://elixir-slackin.herokuapp.com/), channel: #politilounge
