@@ -5,6 +5,10 @@
 # Project Goals
 * Build API wrapper around [Google Civic Information API](https://developers.google.com/civic-information/). This is the [PolitEx library](https://github.com/politilounge/politex).
 * Build Phoenix API and web frontends around the API consumed via the above wrapper. We haven't started this project repository yet.
+* Jekyll Blog at politilounge.com where we post about our learning experiences.
+* Wiki here where we catalog links. (Perhaps similar to the [awesome lists](https://github.com/sindresorhus/awesome)?)
+* Library documentation page at [politex.politilounge.com](http://politex.politilounge.com).
+* Phoenix project code documentation page at TBD URL.
 
 # API Wrapper
 - Wrap [Google Civic Information API](https://developers.google.com/civic-information/).
