@@ -1,1 +1,15 @@
-Welcome to the politilounge.github.io wiki!
+# Project Motivations
+* @ckrailo and @accua wanted a project to hack on while learning Elixir, but quickly realized that others could benefit from an open learning process as well.
+* Now, we want to open the project and process up to others who want to learn as well or help mentor others.
+
+# Project Goals
+* Build API wrapper around Google Civic Information API. This is the [Politex library](https://github.com/politilounge/politex).
+* Build Phoenix API and web frontends around the API consumed via the above wrapper. We haven't started this project repository yet.
+
+# API Wrapper
+- Wrap [Google Civic Information API](https://developers.google.com/civic-information/).
+
+# Phoenix Project
+- RestAPI endpoint for ???
+- GraphQL endpoint for ???
+- Web frontend for querying data from the [Google Civic Information API](https://developers.google.com/civic-information/).
