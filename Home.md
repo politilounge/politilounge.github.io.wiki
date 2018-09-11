@@ -1,5 +1,5 @@
 # Project Motivations
-* @ckrailo and @accua wanted a project to hack on while learning Elixir, but quickly realized that others could benefit from an open learning process as well.
+* [@ckrailo](https://github.com/ckrailo) and [@accua](https://github.com/accua) wanted a project to hack on while learning Elixir, but quickly realized that others could benefit from an open learning process as well.
 * Now, we want to open the project and process up to others who want to learn as well or help mentor others.
 
 # Project Goals
