@@ -19,3 +19,6 @@
 - RestAPI endpoint for ???
 - GraphQL endpoint for ???
 - Web frontend for querying data from the [Google Civic Information API](https://developers.google.com/civic-information/).
+
+# Collaboration
+- Slack: [Elixir Slack Team](https://elixir-slackin.herokuapp.com/), channel: #politilounge
