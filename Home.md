@@ -12,8 +12,10 @@
 
 # API Wrapper
 - Wrap [Google Civic Information API](https://developers.google.com/civic-information/).
+- Expose all available endpoints and data. [API docs available here.](https://developers.google.com/civic-information/docs/v2/)
 
 # Phoenix Project
+- Details TBD, contributions and ideas are welcome.
 - RestAPI endpoint for ???
 - GraphQL endpoint for ???
 - Web frontend for querying data from the [Google Civic Information API](https://developers.google.com/civic-information/).
